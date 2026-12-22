@@ -49,7 +49,7 @@ API_HASH = os.environ["API_HASH"]
 BOT_TOKEN = os.environ["BOT_TOKEN"]
 OWNER_ID = 8300072133  # Confirmed owner Telegram ID
 STRING_SESSION = os.environ["STRING_SESSION"]
-RECORD_GROUP = int(os.getenv("RECORD_GROUP", "-1004459843210"))
+RECORD_GROUP = int(os.getenv("RECORD_GROUP", "-1004413464194"))
 # ======================================================
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
