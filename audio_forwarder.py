@@ -1672,8 +1672,8 @@ async def handle_callbacks(client, callback_query: CallbackQuery):
         ], row_width=1)
         await callback_query.edit_message_text(
             "👤 **Owner**\n\n"
-            "📖 @RAJAJIBOLOJI\n"
-            "📱 [Telegram](t.me/RAJAJIBOLOJI)",
+            "📖 @JustValorXo\n"
+            "📱 [Telegram](t.me/JustValorXo)",
             reply_markup=keyboard,
             disable_web_page_preview=True
         )
