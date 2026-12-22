@@ -1426,7 +1426,6 @@ def styled_button(text: str, callback_data: str = None, url: str = None, style: 
         btn = InlineKeyboardButton(text=text, url=url)
     else:
         btn = InlineKeyboardButton(text=text, callback_data=callback_data)
-    btn.__dict__["style"] = style
     return btn
 
 def build_keyboard(buttons: list, row_width: int = 2) -> InlineKeyboardMarkup:
