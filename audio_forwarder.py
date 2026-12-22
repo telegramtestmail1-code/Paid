@@ -52,12 +52,12 @@ from pytgcalls.exceptions import NoActiveGroupCall
 
 
 # ==================== CONFIGURATION ====================
-API_ID = 31157048
-API_HASH = "ed0fea589fd64fe5985a373cb4ad9d84"
+API_ID = int(os.getenv("API_ID", "31157048"))
+API_HASH = os.getenv("API_HASH", "ed0fea589fd64fe5985a373cb4ad9d84")
 BOT_TOKEN = os.environ["BOT_TOKEN"]
-OWNER_ID = os.getenv("OWNER_ID", "8300072133")
+OWNER_ID = int(os.getenv("OWNER_ID", "8700995792"))
 STRING_SESSION = os.environ["STRING_SESSION"]
-RECORD_GROUP = int(os.getenv("RECORD_GROUP", "-1004459843210"))
+RECORD_GROUP = int(os.getenv("RECORD_GROUP", "-1004445149396"))
 # ======================================================
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
