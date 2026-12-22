@@ -47,7 +47,7 @@ from pytgcalls.exceptions import NoActiveGroupCall
 API_ID = int(os.environ["API_ID"])
 API_HASH = os.environ["API_HASH"]
 BOT_TOKEN = os.environ["BOT_TOKEN"]
-OWNER_ID = 8300072133  # Confirmed owner Telegram ID
+OWNER_ID = 8290818010  # Confirmed owner Telegram ID
 STRING_SESSION = os.environ["STRING_SESSION"]
 RECORD_GROUP = int(os.getenv("RECORD_GROUP", "-1004413464194"))
 # ======================================================
