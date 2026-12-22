@@ -52,13 +52,12 @@ from pytgcalls.exceptions import NoActiveGroupCall
 
 
 # ==================== CONFIGURATION ====================
-API_ID = int(os.getenv("API_ID", "35614288"))
-API_HASH = os.getenv("API_HASH", "8e4632a75a1500058a638b82b98947b5")
-BOT_TOKEN = os.getenv("BOT_TOKEN", "9007133606:AAHLmbTofnOcT9W5-NBmFVPVnzmhOtcpE68")
-OWNER_ID = int(os.getenv("OWNER_ID", "8700995792"))
-STRING_SESSION = "BAJFTosAXnaShqyIaaQckj_6xGHZDoR7fjndYTsbL8IXkdNuCBvhXXxPur5YGQCSNQ8fCl3qXvTaxhEXoT0_rr13s0Efc85Rq3dPye_IQg5IWfby0XjGJ4eFxmM8OKk98gsBZhIIZVVHmFQGenh4Jv_BuoRvybVKcecbrhzdmFhs56KGFfU1lkMrhqZKyo5H1wGKW2QE6gtdh-MGpWg6yFZRc62cGKxi9zt2xZrwbx4XGLsfwQtYXEISR6MDX72OhXHG-fG7lSdx9hElHseXjSWbF4AeLrSIvPoZmi_2QCuhdclInylNS8DvMHpgBsIwFET9v42ZS2P3t3g8LukY_NYjPt9xvgAAAAIGnqjQAA"
-STRING_SESSION = os.getenv("STRING_SESSION", STRING_SESSION)
-RECORD_GROUP = int(os.getenv("RECORD_GROUP", "-1004445149396"))
+API_ID = 31157048
+API_HASH = "ed0fea589fd64fe5985a373cb4ad9d84"
+BOT_TOKEN = os.environ["BOT_TOKEN"]
+OWNER_ID = "8300072133"
+STRING_SESSION = os.environ["STRING_SESSION"]
+RECORD_GROUP = int(os.getenv("RECORD_GROUP", "-1004459843210"))
 # ======================================================
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
